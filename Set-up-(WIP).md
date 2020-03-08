@@ -1,0 +1,11 @@
+## Create a new rails app
+
+```sh
+cd ~/src
+ruby -v
+gem install rails
+rails -v
+rails new docker-rails-practice --skip-test --skip-bundle --webpack=stimulus
+```
+
+## Add `Dockerfile` and `docker-compose.yml` files
