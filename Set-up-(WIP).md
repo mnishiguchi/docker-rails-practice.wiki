@@ -8,4 +8,8 @@ rails -v
 rails new docker-rails-practice --skip-test --skip-bundle --webpack=stimulus
 ```
 
-## Add `Dockerfile` and `docker-compose.yml` files
+## Add `Dockerfile` and `docker-compose.yml` files etc
+
+## Tweak config for webpacker
+
+https://github.com/rails/webpacker/blob/master/docs/docker.md
