@@ -15,3 +15,4 @@ rails new docker-rails-practice --skip-test --skip-bundle --webpack=stimulus
 - https://github.com/rails/webpacker/blob/master/docs/docker.md
 - https://github.com/rails/webpacker/issues/1374
 - https://github.com/rails/webpacker/issues/506
+- https://github.com/rails/webpacker/issues/2171
