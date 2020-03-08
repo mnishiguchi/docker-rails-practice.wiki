@@ -12,4 +12,5 @@ rails new docker-rails-practice --skip-test --skip-bundle --webpack=stimulus
 
 ## Tweak config for webpacker
 
-https://github.com/rails/webpacker/blob/master/docs/docker.md
+- https://github.com/rails/webpacker/blob/master/docs/docker.md
+- https://github.com/rails/webpacker/issues/1374
